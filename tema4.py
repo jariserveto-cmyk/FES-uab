@@ -61,6 +61,7 @@ while comptador <11:
 # Un número és primer si només és divisible per 1 i per ell mateix.
 #numero = int(input('Introdueix un numero enter positiu:'))
 #while numero > 0:
+    #if 
  
 
 # Exercici 7: Suma fins al zero
@@ -106,6 +107,15 @@ while comptador <= fibonacci:
 # Demana a l'usuari que provi d'endevinar-lo i continua demanant números amb un bucle while
 # fins que l'encerti.
 # Després de cada intent incorrecte, indica si el número secret és més gran o més petit.
+num_sercret = 7
+num_usuari = int(input('Entra un numero i intenta endevinar el num secret'))
+while num_sercret != num_usuari:
+    print('Torna-ho a intentar')
+    num_usuari = int(input('Entra un numero i intenta endevinar el num secret'))
+    if num_sercret == num_usuari:
+        print('Has encertat')
+
+
 
 
 
