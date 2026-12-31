@@ -135,8 +135,14 @@ for i in num:
 
 # Exercici 2: Calcular la mitjana d'una llista
 # Donada la llista de números següent:
-# numeros = [10, 20, 30, 40, 50]
+numeros = [10, 20, 30, 40, 50]
+suma = 0 
 # Calcula la mitjana dels números fent servir un bucle for.
+for numero in numeros:
+    suma += numero
+mitjana = suma/len(numeros)
+print(mitjana)
+
 
 # Exercici 3: Buscar el màxim d'una llista
 # Donada la llista de números següent:
