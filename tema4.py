@@ -146,25 +146,45 @@ print(mitjana)
 
 # Exercici 3: Buscar el màxim d'una llista
 # Donada la llista de números següent:
-# numeros = [15, 5, 25, 10, 20]
+numeros = [15, 5, 25, 10, 20]
+maxim = numeros[0]
 # Troba el número màxim de la llista fent servir un bucle for.
+for numero in numeros:
+    if numero > maxim:
+        maxim = numero
+print(maxim)        
+     
 
 # Exercici 4: Filtrar cadenes per longitud
 # Donada la llista de paraules següent:
-# paraules = ["casa", "arbre", "sol", "elefant", "lluna"]
+paraules = ["casa", "arbre", "sol", "elefant", "lluna"]
 # Crea una llista nova que contingui només les paraules amb més de 5 lletres
 # fent servir un bucle for i list comprehension.
+paraules_llarges=[paraula for paraula in paraules if len(paraula)>5]
+print(paraules_llarges)
 
 # Exercici 5: Comptar paraules que comencen per una lletra
 # Donada la llista de paraules següent:
-# paraules = ["casa", "arbre", "sol", "elefant", "lluna", "cotxe"]
+paraules = ["casa", "arbre", "sol", "elefant", "lluna", "cotxe"]
 # Demana a l'usuari que introdueixi una lletra.
 # Compta quantes paraules de la llista comencen per aquesta lletra (sense diferenciar majúscules/minúscules).
+lletra = input('Introdueix una lletra').lower()
+comptador = 0
+for paraula in paraules:
+    if paraula.startswith(lletra):
+        comptador += 1
+print(comptador) 
+
+
 
 # Exercici 6: Mesures de tensió d'un sensor
 # Durant una prova s'han registrat les tensions següents (en volts):
-# tensions = [4.8, 5.0, 5.1, 4.9, 5.2]
+tensions = [4.8, 5.0, 5.1, 4.9, 5.2]
 # Fent servir un bucle for, calcula la tensió mitjana i imprimeix-la.
+suma = 0
+for tensio in tensions:
+    suma += tensio
+mitjana = suma/len(tensions)
 
 # Exercici 7: Corrent en resistències
 # En un circuit s'aplica una tensió de 12 V a aquestes resistències:
